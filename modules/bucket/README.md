@@ -63,7 +63,6 @@ No modules.
 | Name | Description |
 |------|-------------|
 | <a name="output_bucket_name"></a> [bucket\_name](#output\_bucket\_name) | The name of bucket. |
-| <a name="output_website_url"></a> [website\_url](#output\_website\_url) | The publicly accessible web address where the bucket’s website can be viewed. |
 <!-- END_TF_DOCS -->
 
 ## Contributing
