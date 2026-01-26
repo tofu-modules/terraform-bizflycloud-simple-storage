@@ -62,7 +62,10 @@ No modules.
 
 | Name | Description |
 |------|-------------|
+| <a name="output_bucket_endpoint"></a> [bucket\_endpoint](#output\_bucket\_endpoint) | The endpoint of bucket. |
 | <a name="output_bucket_name"></a> [bucket\_name](#output\_bucket\_name) | The name of bucket. |
+| <a name="output_bucket_url"></a> [bucket\_url](#output\_bucket\_url) | The URL of bucket. |
+| <a name="output_website_url"></a> [website\_url](#output\_website\_url) | The publicly accessible web address of bucket. |
 <!-- END_TF_DOCS -->
 
 ## Contributing
