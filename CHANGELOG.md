@@ -5,19 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## v0.1.1 - 2026-01-26
 
-### v0.1.1 - 2026-01-26
+## [Unreleased](https://github.com/tofu-modules/terraform-bizflycloud-simple-storage/compare/v0.1.1...HEAD)
 
-#### Add
+<!-- New Release notes will be placed here automatically -->
+
+
+## [v0.1.1](https://github.com/tofu-modules/terraform-bizflycloud-simple-storage/compare/v0.1.0...v0.1.1) - 2026-01-26
+
+### Add
 
 - Add more outputs (`bucket_endpoint` và `bucket_url`)
 
-## Unreleased
 
-<!-- New Release notes will be placed here automatically -->
-## v0.1.0 - 2026-01-10
+## [v0.1.0](https://github.com/tofu-modules/terraform-bizflycloud-simple-storage/releases/tag/v0.1.0) - 2026-01-10
 
 ### The first release
-
-**Full Changelog**: https://github.com/tofu-modules/terraform-bizflycloud-simple-storage/commits/v0.1.0
