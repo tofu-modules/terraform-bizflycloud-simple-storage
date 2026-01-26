@@ -13,7 +13,7 @@ output "bucket_url" {
   description = "The URL of bucket."
 }
 
-output "website_url" {
-  value       = try(bizflycloud_simple_storage_bucket_website_config.this[0].website_url)
-  description = "The publicly accessible web address of bucket."
-}
+# output "website_url" {
+#   value       = try(bizflycloud_simple_storage_bucket_website_config.this[0].website_url)
+#   description = "The publicly accessible web address of bucket."
+# }
